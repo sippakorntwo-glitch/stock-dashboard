@@ -1,18 +1,18 @@
 {
-  "recorded_at": "2026-11-28T22:53:28.916222+00:00",
-  "run_id": "46197454353",
+  "recorded_at": "2026-11-29T03:31:27.476505+00:00",
+  "run_id": "46219352776",
   "source_sha": "f259b94e86df4f2423be08b9bb7846675f7169ee",
-  "started_at": "2026-11-28T22:36:42.070098+00:00",
-  "source_generation": "generations/20261128T161925Z-8cb3c20f",
+  "started_at": "2026-11-29T03:14:01.609799+00:00",
+  "source_generation": "generations/20261128T235650Z-5a54159b",
   "scope": "Every catalog member; source validation, period alignment and formula audit. Not external verification of every company filing.",
   "recovery": {
     "restored": 0,
     "reason": "No compatible financial recovery artifact"
   },
-  "finished_at": "2026-11-28T22:53:28.882864+00:00",
+  "finished_at": "2026-11-29T03:31:27.448293+00:00",
   "result": "audit_completed",
   "data_complete": false,
-  "generation": "generations/20261128T224850Z-b4bfc2f0",
+  "generation": "generations/20261129T032645Z-ec77fac6",
   "coverage": {
     "universe": 9876,
     "prices": 9876,
@@ -29,15 +29,15 @@
   "summary_policy": "Control values and whole-catalog totals are exact. Diagnostic lists are samples with omission counts; example nested evidence is in full_artifacts.",
   "full_artifacts": {
     "report": "company-financials-report.json",
-    "report_bytes": 309719,
-    "report_sha256": "c687aad26dc4992207bc36a6351b73a65b750c0d4d709db5446b6f423a788a8e",
+    "report_bytes": 293398,
+    "report_sha256": "d5c3e900a46674bb758e1d9c174c596a8d6faf3429f7225b385685db6e12302b",
     "per_security": "company-financials-all-securities.csv",
     "per_metric": "company-financials-all-metrics.csv",
     "recovery": "company-financials-recovery.json.gz",
     "recovery_manifest": "company-financials-recovery.manifest.json",
     "artifact_name": "company-financials-audit-1",
     "artifact_name_prefix": "company-financials-audit-",
-    "run_url": "https://github.com/sippakorntwo-glitch/stock-dashboard/actions/runs/46197454353",
+    "run_url": "https://github.com/sippakorntwo-glitch/stock-dashboard/actions/runs/46219352776",
     "availability": "Scheduled for upload by this run; availability depends on the artifact step and retention"
   },
   "before": {
@@ -47,110 +47,110 @@
       "statements_available": 4159,
       "companies_rechecked_revision": 4159,
       "companies_with_statement_gaps": 4028,
-      "companies_without_financial_currency": 632,
+      "companies_without_financial_currency": 40,
       "companies_checked_with_sec": 0,
       "companies_with_source_disagreements": 0,
       "sec_filled_cells": 0,
-      "with_missing_applicable_metrics": 3751,
-      "with_invalid_source_metrics": 89,
+      "with_missing_applicable_metrics": 3683,
+      "with_invalid_source_metrics": 106,
       "funds": 5676
     },
     "field_counts": {
       "marketCap": {
-        "available": 3582,
-        "not_reported": 618,
+        "available": 4182,
+        "not_reported": 18,
         "not_applicable": 5676
       },
       "enterpriseValue": {
-        "available": 3360,
-        "missing_inputs": 168,
-        "not_reported": 672,
+        "available": 3919,
+        "missing_inputs": 196,
+        "not_reported": 85,
         "not_applicable": 5676
       },
       "trailingPE": {
-        "available": 1964,
-        "not_meaningful": 1474,
-        "not_reported": 762,
+        "available": 2286,
+        "not_meaningful": 1743,
+        "not_reported": 171,
         "not_applicable": 5676
       },
       "forwardPE": {
-        "available": 2057,
-        "not_meaningful": 747,
-        "not_reported": 1396,
+        "available": 2431,
+        "not_meaningful": 896,
+        "not_reported": 873,
         "not_applicable": 5676
       },
       "priceToBook": {
-        "available": 3080,
-        "not_meaningful": 531,
-        "not_reported": 589,
+        "available": 3621,
+        "not_meaningful": 546,
+        "not_reported": 33,
         "not_applicable": 5676
       },
       "priceToSales": {
-        "available": 2897,
-        "not_reported": 1123,
-        "missing_inputs": 151,
-        "not_meaningful": 29,
+        "available": 3402,
+        "not_reported": 589,
+        "missing_inputs": 178,
+        "not_meaningful": 31,
         "not_applicable": 5676
       },
       "evRevenue": {
-        "available": 2885,
-        "not_reported": 1136,
-        "missing_inputs": 150,
-        "not_meaningful": 29,
+        "available": 3388,
+        "not_reported": 605,
+        "missing_inputs": 176,
+        "not_meaningful": 31,
         "not_applicable": 5676
       },
       "evEbitda": {
-        "available": 1769,
-        "not_reported": 1313,
-        "not_meaningful": 965,
-        "missing_inputs": 153,
+        "available": 2061,
+        "not_reported": 834,
+        "not_meaningful": 1131,
+        "missing_inputs": 174,
         "not_applicable": 5676
       },
       "grossMargins": {
-        "available": 3940,
-        "not_meaningful": 70,
-        "not_reported": 190,
+        "available": 4117,
+        "not_meaningful": 72,
+        "not_reported": 11,
         "not_applicable": 5676
       },
       "operatingMargins": {
-        "available": 3619,
-        "not_meaningful": 471,
-        "not_reported": 110,
+        "available": 3717,
+        "not_meaningful": 472,
+        "not_reported": 11,
         "not_applicable": 5676
       },
       "profitMargins": {
-        "available": 3696,
+        "available": 3712,
         "not_meaningful": 477,
-        "not_reported": 27,
+        "not_reported": 11,
         "not_applicable": 5676
       },
       "returnOnEquity": {
-        "available": 3512,
-        "not_meaningful": 564,
-        "not_reported": 124,
+        "available": 3524,
+        "not_meaningful": 569,
+        "not_reported": 107,
         "not_applicable": 5676
       },
       "returnOnAssets": {
-        "available": 3974,
-        "not_reported": 223,
+        "available": 3989,
+        "not_reported": 208,
         "not_meaningful": 3,
         "not_applicable": 5676
       },
       "roic": {
         "available": 1349,
-        "missing_inputs": 1496,
-        "not_meaningful": 1317,
+        "missing_inputs": 1495,
+        "not_meaningful": 1318,
         "pending": 38,
         "not_applicable": 5676
       },
       "revenueGrowth": {
-        "available": 2947,
-        "not_reported": 1253,
+        "available": 3457,
+        "not_reported": 743,
         "not_applicable": 5676
       },
       "earningsGrowth": {
-        "available": 1662,
-        "not_reported": 2538,
+        "available": 1945,
+        "not_reported": 2255,
         "not_applicable": 5676
       },
       "revenueGrowthFY": {
@@ -169,14 +169,14 @@
       },
       "epsGrowthFY": {
         "available": 2038,
-        "not_reported": 440,
-        "not_meaningful": 1684,
+        "not_reported": 439,
+        "not_meaningful": 1685,
         "pending": 38,
         "not_applicable": 5676
       },
       "revenue": {
-        "available": 4063,
-        "not_reported": 137,
+        "available": 4064,
+        "not_reported": 136,
         "not_applicable": 5676
       },
       "grossProfit": {
@@ -198,42 +198,42 @@
         "not_applicable": 5676
       },
       "ebitda": {
-        "available": 3664,
-        "not_reported": 536,
+        "available": 3674,
+        "not_reported": 526,
         "not_applicable": 5676
       },
       "netIncome": {
-        "available": 4134,
-        "not_reported": 66,
+        "available": 4139,
+        "not_reported": 61,
         "not_applicable": 5676
       },
       "dilutedEPS": {
-        "available": 4023,
-        "not_reported": 177,
+        "available": 4031,
+        "not_reported": 169,
         "not_applicable": 5676
       },
       "debtToEquity": {
-        "available": 3525,
-        "not_meaningful": 442,
-        "not_reported": 233,
+        "available": 3535,
+        "not_meaningful": 451,
+        "not_reported": 214,
         "not_applicable": 5676
       },
       "liabilitiesToEquity": {
-        "available": 3846,
-        "not_meaningful": 304,
+        "available": 3847,
+        "not_meaningful": 303,
         "pending": 38,
         "not_reported": 12,
         "not_applicable": 5676
       },
       "currentRatio": {
-        "available": 3843,
-        "not_reported": 356,
+        "available": 3872,
+        "not_reported": 327,
         "not_meaningful": 1,
         "not_applicable": 5676
       },
       "quickRatio": {
-        "available": 3741,
-        "not_reported": 459,
+        "available": 3807,
+        "not_reported": 393,
         "not_applicable": 5676
       },
       "cashRatio": {
@@ -269,13 +269,13 @@
         "not_applicable": 5676
       },
       "cash": {
-        "available": 4072,
-        "not_reported": 128,
+        "available": 4146,
+        "not_reported": 54,
         "not_applicable": 5676
       },
       "totalDebt": {
-        "available": 4114,
-        "not_reported": 85,
+        "available": 4156,
+        "not_reported": 43,
         "invalid": 1,
         "not_applicable": 5676
       },
@@ -304,8 +304,8 @@
         "not_applicable": 5676
       },
       "operatingCashflow": {
-        "available": 4124,
-        "not_reported": 76,
+        "available": 4130,
+        "not_reported": 70,
         "not_applicable": 5676
       },
       "capex": {
@@ -315,8 +315,8 @@
         "not_applicable": 5676
       },
       "freeCashflow": {
-        "available": 4058,
-        "not_reported": 142,
+        "available": 4059,
+        "not_reported": 141,
         "not_applicable": 5676
       },
       "fcfMargin": {
@@ -327,9 +327,9 @@
         "not_applicable": 5676
       },
       "cashConversion": {
-        "available": 2218,
+        "available": 2219,
         "missing_inputs": 230,
-        "not_meaningful": 1714,
+        "not_meaningful": 1713,
         "pending": 38,
         "not_applicable": 5676
       },
@@ -340,15 +340,15 @@
         "not_applicable": 5676
       },
       "dividendYield": {
-        "available": 3516,
-        "invalid": 79,
-        "not_reported": 605,
+        "available": 4099,
+        "invalid": 96,
+        "not_reported": 5,
         "not_applicable": 5676
       },
       "payoutRatio": {
-        "available": 1955,
-        "not_meaningful": 952,
-        "not_reported": 1293,
+        "available": 2277,
+        "not_meaningful": 1131,
+        "not_reported": 792,
         "not_applicable": 5676
       },
       "dividendsPaid": {
@@ -366,18 +366,18 @@
         "not_applicable": 5676
       },
       "targetMeanPrice": {
-        "available": 2643,
-        "not_reported": 1557,
+        "available": 3127,
+        "not_reported": 1073,
         "not_applicable": 5676
       },
       "analystCount": {
-        "available": 2643,
-        "not_reported": 1557,
+        "available": 3128,
+        "not_reported": 1072,
         "not_applicable": 5676
       },
       "forwardEps": {
-        "available": 2798,
-        "not_reported": 1402,
+        "available": 3321,
+        "not_reported": 879,
         "not_applicable": 5676
       }
     },
@@ -440,53 +440,43 @@
       "ATCX",
       "DXYZ",
       "GBAB",
-      "CNP",
-      "CRNC",
-      "CSHR",
-      "DOC",
-      "DRTS",
-      "ECPG",
-      "EXTR",
-      "FISI",
-      "FLWS",
-      "AFG",
-      "AGCO",
-      "ANET",
-      "APT",
-      "AVEX",
-      "BLCO",
-      "BMA",
-      "BOH",
-      "BTE",
-      "BVS",
-      "BWB",
-      "BXC",
-      "CCB",
-      "CMI",
-      "CRCL",
-      "CRS",
-      "CTGO",
-      "DDD",
-      "EPD",
-      "FLR",
-      "FRPT",
-      "FTNT",
-      "ABAT",
-      "ABX",
-      "AGPU",
-      "AIBZ",
-      "AJG",
-      "ARHS",
-      "BFH",
-      "BKD",
-      "BWIN",
-      "BXMT",
-      "CCJ"
+      "BCX",
+      "BIT",
+      "BTX",
+      "FSCO",
+      "BCAT",
+      "BMN",
+      "BOT",
+      "ETX",
+      "BPAC",
+      "FACT",
+      "BMEZ",
+      "BST",
+      "KBDC",
+      "WATR",
+      "XFLT",
+      "NCDL",
+      "IGI",
+      "PDCC",
+      "GGZ",
+      "IMC",
+      "NHIC",
+      "NIQ",
+      "LION",
+      "SEV",
+      "RGT",
+      "VRXA",
+      "RITR",
+      "BIOT",
+      "RMSG",
+      "SI",
+      "ROC",
+      "PLTS"
     ],
     "missing_currency_symbols_summary": {
-      "total": 632,
-      "included": 50,
-      "omitted": 582,
+      "total": 40,
+      "included": 40,
+      "omitted": 0,
       "selection": "prefix"
     },
     "data_complete": false,
@@ -1757,7 +1747,7 @@
           "source": "Yahoo Finance profile",
           "basis": "Provider period",
           "end": null,
-          "currency": null,
+          "currency": "USD",
           "formula": "Provider debtToEquity percentage / 100",
           "reason": "Corporate financial statements do not apply to this ETF / ETP."
         },
@@ -1767,7 +1757,7 @@
           "source": "Yahoo Finance profile",
           "basis": "Provider period",
           "end": null,
-          "currency": null,
+          "currency": "USD",
           "formula": null,
           "reason": "Corporate financial statements do not apply to this ETF / ETP."
         },
@@ -1776,7 +1766,7 @@
           "state": "not_applicable",
           "basis": "Not reported",
           "end": null,
-          "currency": null,
+          "currency": "USD",
           "source": "Financial statements",
           "formula": null,
           "reason": "Corporate financial statements do not apply to this ETF / ETP."
@@ -1786,7 +1776,7 @@
           "state": "not_applicable",
           "basis": "Not reported",
           "end": null,
-          "currency": null,
+          "currency": "USD",
           "source": "Financial statements",
           "formula": null,
           "reason": "Corporate financial statements do not apply to this ETF / ETP."
@@ -1796,7 +1786,7 @@
           "state": "not_applicable",
           "basis": "Not reported",
           "end": null,
-          "currency": null,
+          "currency": "USD",
           "source": "Financial statements",
           "formula": null,
           "reason": "Corporate financial statements do not apply to this ETF / ETP."
@@ -1807,7 +1797,7 @@
           "source": "Yahoo Finance profile",
           "basis": "Provider period",
           "end": null,
-          "currency": null,
+          "currency": "USD",
           "formula": null,
           "reason": "Corporate financial statements do not apply to this ETF / ETP."
         },
@@ -1817,7 +1807,7 @@
           "source": "Yahoo Finance profile",
           "basis": "Provider period",
           "end": null,
-          "currency": null,
+          "currency": "USD",
           "formula": null,
           "reason": "Corporate financial statements do not apply to this ETF / ETP."
         }
@@ -1994,92 +1984,92 @@
       "statements_available": 4159,
       "companies_rechecked_revision": 4159,
       "companies_with_statement_gaps": 4028,
-      "companies_without_financial_currency": 632,
+      "companies_without_financial_currency": 40,
       "companies_checked_with_sec": 0,
       "companies_with_source_disagreements": 0,
       "sec_filled_cells": 0,
-      "with_missing_applicable_metrics": 3751,
-      "with_invalid_source_metrics": 89,
+      "with_missing_applicable_metrics": 3683,
+      "with_invalid_source_metrics": 106,
       "funds": 5676
     },
     "field_counts": {
       "marketCap": {
-        "available": 3582,
-        "not_reported": 618,
+        "available": 4182,
+        "not_reported": 18,
         "not_applicable": 5676
       },
       "enterpriseValue": {
-        "available": 3360,
-        "missing_inputs": 168,
-        "not_reported": 672,
+        "available": 3919,
+        "missing_inputs": 196,
+        "not_reported": 85,
         "not_applicable": 5676
       },
       "trailingPE": {
-        "available": 1964,
-        "not_meaningful": 1474,
-        "not_reported": 762,
+        "available": 2286,
+        "not_meaningful": 1743,
+        "not_reported": 171,
         "not_applicable": 5676
       },
       "forwardPE": {
-        "available": 2057,
-        "not_meaningful": 747,
-        "not_reported": 1396,
+        "available": 2431,
+        "not_meaningful": 896,
+        "not_reported": 873,
         "not_applicable": 5676
       },
       "priceToBook": {
-        "available": 3080,
-        "not_meaningful": 531,
-        "not_reported": 589,
+        "available": 3621,
+        "not_meaningful": 546,
+        "not_reported": 33,
         "not_applicable": 5676
       },
       "priceToSales": {
-        "available": 2897,
-        "not_reported": 1123,
-        "missing_inputs": 151,
-        "not_meaningful": 29,
+        "available": 3402,
+        "not_reported": 589,
+        "missing_inputs": 178,
+        "not_meaningful": 31,
         "not_applicable": 5676
       },
       "evRevenue": {
-        "available": 2885,
-        "not_reported": 1136,
-        "missing_inputs": 150,
-        "not_meaningful": 29,
+        "available": 3388,
+        "not_reported": 605,
+        "missing_inputs": 176,
+        "not_meaningful": 31,
         "not_applicable": 5676
       },
       "evEbitda": {
-        "available": 1769,
-        "not_reported": 1313,
-        "not_meaningful": 965,
-        "missing_inputs": 153,
+        "available": 2061,
+        "not_reported": 834,
+        "not_meaningful": 1131,
+        "missing_inputs": 174,
         "not_applicable": 5676
       },
       "grossMargins": {
-        "available": 3940,
-        "not_meaningful": 70,
-        "not_reported": 190,
+        "available": 4117,
+        "not_meaningful": 72,
+        "not_reported": 11,
         "not_applicable": 5676
       },
       "operatingMargins": {
-        "available": 3619,
-        "not_meaningful": 471,
-        "not_reported": 110,
+        "available": 3717,
+        "not_meaningful": 472,
+        "not_reported": 11,
         "not_applicable": 5676
       },
       "profitMargins": {
-        "available": 3696,
+        "available": 3712,
         "not_meaningful": 477,
-        "not_reported": 27,
+        "not_reported": 11,
         "not_applicable": 5676
       },
       "returnOnEquity": {
-        "available": 3513,
-        "not_meaningful": 563,
-        "not_reported": 124,
+        "available": 3524,
+        "not_meaningful": 569,
+        "not_reported": 107,
         "not_applicable": 5676
       },
       "returnOnAssets": {
-        "available": 3974,
-        "not_reported": 223,
+        "available": 3989,
+        "not_reported": 208,
         "not_meaningful": 3,
         "not_applicable": 5676
       },
@@ -2091,13 +2081,13 @@
         "not_applicable": 5676
       },
       "revenueGrowth": {
-        "available": 2947,
-        "not_reported": 1253,
+        "available": 3457,
+        "not_reported": 743,
         "not_applicable": 5676
       },
       "earningsGrowth": {
-        "available": 1662,
-        "not_reported": 2538,
+        "available": 1945,
+        "not_reported": 2255,
         "not_applicable": 5676
       },
       "revenueGrowthFY": {
@@ -2122,8 +2112,8 @@
         "not_applicable": 5676
       },
       "revenue": {
-        "available": 4063,
-        "not_reported": 137,
+        "available": 4064,
+        "not_reported": 136,
         "not_applicable": 5676
       },
       "grossProfit": {
@@ -2145,24 +2135,24 @@
         "not_applicable": 5676
       },
       "ebitda": {
-        "available": 3664,
-        "not_reported": 536,
+        "available": 3674,
+        "not_reported": 526,
         "not_applicable": 5676
       },
       "netIncome": {
-        "available": 4134,
-        "not_reported": 66,
+        "available": 4139,
+        "not_reported": 61,
         "not_applicable": 5676
       },
       "dilutedEPS": {
-        "available": 4023,
-        "not_reported": 177,
+        "available": 4031,
+        "not_reported": 169,
         "not_applicable": 5676
       },
       "debtToEquity": {
-        "available": 3526,
-        "not_meaningful": 441,
-        "not_reported": 233,
+        "available": 3535,
+        "not_meaningful": 451,
+        "not_reported": 214,
         "not_applicable": 5676
       },
       "liabilitiesToEquity": {
@@ -2173,14 +2163,14 @@
         "not_applicable": 5676
       },
       "currentRatio": {
-        "available": 3843,
-        "not_reported": 356,
+        "available": 3872,
+        "not_reported": 327,
         "not_meaningful": 1,
         "not_applicable": 5676
       },
       "quickRatio": {
-        "available": 3741,
-        "not_reported": 459,
+        "available": 3807,
+        "not_reported": 393,
         "not_applicable": 5676
       },
       "cashRatio": {
@@ -2216,13 +2206,13 @@
         "not_applicable": 5676
       },
       "cash": {
-        "available": 4072,
-        "not_reported": 128,
+        "available": 4146,
+        "not_reported": 54,
         "not_applicable": 5676
       },
       "totalDebt": {
-        "available": 4114,
-        "not_reported": 85,
+        "available": 4156,
+        "not_reported": 43,
         "invalid": 1,
         "not_applicable": 5676
       },
@@ -2251,8 +2241,8 @@
         "not_applicable": 5676
       },
       "operatingCashflow": {
-        "available": 4124,
-        "not_reported": 76,
+        "available": 4130,
+        "not_reported": 70,
         "not_applicable": 5676
       },
       "capex": {
@@ -2262,8 +2252,8 @@
         "not_applicable": 5676
       },
       "freeCashflow": {
-        "available": 4058,
-        "not_reported": 142,
+        "available": 4059,
+        "not_reported": 141,
         "not_applicable": 5676
       },
       "fcfMargin": {
@@ -2287,15 +2277,15 @@
         "not_applicable": 5676
       },
       "dividendYield": {
-        "available": 3516,
-        "invalid": 79,
-        "not_reported": 605,
+        "available": 4099,
+        "invalid": 96,
+        "not_reported": 5,
         "not_applicable": 5676
       },
       "payoutRatio": {
-        "available": 1955,
-        "not_meaningful": 952,
-        "not_reported": 1293,
+        "available": 2277,
+        "not_meaningful": 1131,
+        "not_reported": 792,
         "not_applicable": 5676
       },
       "dividendsPaid": {
@@ -2313,18 +2303,18 @@
         "not_applicable": 5676
       },
       "targetMeanPrice": {
-        "available": 2643,
-        "not_reported": 1557,
+        "available": 3127,
+        "not_reported": 1073,
         "not_applicable": 5676
       },
       "analystCount": {
-        "available": 2643,
-        "not_reported": 1557,
+        "available": 3128,
+        "not_reported": 1072,
         "not_applicable": 5676
       },
       "forwardEps": {
-        "available": 2798,
-        "not_reported": 1402,
+        "available": 3321,
+        "not_reported": 879,
         "not_applicable": 5676
       }
     },
@@ -2387,53 +2377,43 @@
       "ATCX",
       "DXYZ",
       "GBAB",
-      "CNP",
-      "CRNC",
-      "CSHR",
-      "DOC",
-      "DRTS",
-      "ECPG",
-      "EXTR",
-      "FISI",
-      "FLWS",
-      "AFG",
-      "AGCO",
-      "ANET",
-      "APT",
-      "AVEX",
-      "BLCO",
-      "BMA",
-      "BOH",
-      "BTE",
-      "BVS",
-      "BWB",
-      "BXC",
-      "CCB",
-      "CMI",
-      "CRCL",
-      "CRS",
-      "CTGO",
-      "DDD",
-      "EPD",
-      "FLR",
-      "FRPT",
-      "FTNT",
-      "ABAT",
-      "ABX",
-      "AGPU",
-      "AIBZ",
-      "AJG",
-      "ARHS",
-      "BFH",
-      "BKD",
-      "BWIN",
-      "BXMT",
-      "CCJ"
+      "BCX",
+      "BIT",
+      "BTX",
+      "FSCO",
+      "BCAT",
+      "BMN",
+      "BOT",
+      "ETX",
+      "BPAC",
+      "FACT",
+      "BMEZ",
+      "BST",
+      "KBDC",
+      "WATR",
+      "XFLT",
+      "NCDL",
+      "IGI",
+      "PDCC",
+      "GGZ",
+      "IMC",
+      "NHIC",
+      "NIQ",
+      "LION",
+      "SEV",
+      "RGT",
+      "VRXA",
+      "RITR",
+      "BIOT",
+      "RMSG",
+      "SI",
+      "ROC",
+      "PLTS"
     ],
     "missing_currency_symbols_summary": {
-      "total": 632,
-      "included": 50,
-      "omitted": 582,
+      "total": 40,
+      "included": 40,
+      "omitted": 0,
       "selection": "prefix"
     },
     "data_complete": false,
@@ -3704,7 +3684,7 @@
           "source": "Yahoo Finance profile",
           "basis": "Provider period",
           "end": null,
-          "currency": null,
+          "currency": "USD",
           "formula": "Provider debtToEquity percentage / 100",
           "reason": "Corporate financial statements do not apply to this ETF / ETP."
         },
@@ -3714,7 +3694,7 @@
           "source": "Yahoo Finance profile",
           "basis": "Provider period",
           "end": null,
-          "currency": null,
+          "currency": "USD",
           "formula": null,
           "reason": "Corporate financial statements do not apply to this ETF / ETP."
         },
@@ -3723,7 +3703,7 @@
           "state": "not_applicable",
           "basis": "Not reported",
           "end": null,
-          "currency": null,
+          "currency": "USD",
           "source": "Financial statements",
           "formula": null,
           "reason": "Corporate financial statements do not apply to this ETF / ETP."
@@ -3733,7 +3713,7 @@
           "state": "not_applicable",
           "basis": "Not reported",
           "end": null,
-          "currency": null,
+          "currency": "USD",
           "source": "Financial statements",
           "formula": null,
           "reason": "Corporate financial statements do not apply to this ETF / ETP."
@@ -3743,7 +3723,7 @@
           "state": "not_applicable",
           "basis": "Not reported",
           "end": null,
-          "currency": null,
+          "currency": "USD",
           "source": "Financial statements",
           "formula": null,
           "reason": "Corporate financial statements do not apply to this ETF / ETP."
@@ -3754,7 +3734,7 @@
           "source": "Yahoo Finance profile",
           "basis": "Provider period",
           "end": null,
-          "currency": null,
+          "currency": "USD",
           "formula": null,
           "reason": "Corporate financial statements do not apply to this ETF / ETP."
         },
@@ -3764,7 +3744,7 @@
           "source": "Yahoo Finance profile",
           "basis": "Provider period",
           "end": null,
-          "currency": null,
+          "currency": "USD",
           "formula": null,
           "reason": "Corporate financial statements do not apply to this ETF / ETP."
         }
@@ -3935,10 +3915,10 @@
     }
   },
   "collection": {
-    "due_before": 2016,
+    "due_before": 2561,
     "attempted": 400,
-    "updated": 9,
-    "not_reported": 2,
+    "updated": 0,
+    "not_reported": 1,
     "failed": 0,
     "errors": [],
     "errors_summary": {
@@ -3947,25 +3927,15 @@
       "omitted": 0,
       "selection": "prefix"
     },
-    "symbols_updated": [
-      "QCLS",
-      "QXL",
-      "RENX",
-      "RIME",
-      "RNAZ",
-      "SBLK",
-      "SDOT",
-      "SGLY",
-      "SIEB"
-    ],
+    "symbols_updated": [],
     "symbols_updated_summary": {
-      "total": 9,
-      "included": 9,
+      "total": 0,
+      "included": 0,
       "omitted": 0,
       "selection": "prefix"
     },
     "only_missing": false,
-    "retained_fields": 7770,
-    "remaining_due": 1616
+    "retained_fields": 7687,
+    "remaining_due": 2161
   }
 }
