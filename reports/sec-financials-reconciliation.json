@@ -1,18 +1,18 @@
 {
-  "recorded_at": "2026-11-30T11:46:09.617004+00:00",
-  "run_id": "46412086837",
+  "recorded_at": "2026-12-01T02:28:47.355406+00:00",
+  "run_id": "46560659706",
   "source_sha": "f259b94e86df4f2423be08b9bb7846675f7169ee",
-  "started_at": "2026-11-30T11:45:20.709333+00:00",
-  "source_generation": "generations/20261130T081055Z-721d774d",
+  "started_at": "2026-12-01T02:23:43.577157+00:00",
+  "source_generation": "generations/20261130T202640Z-d0569bfe",
   "scope": "Every catalog member; source validation, period alignment and formula audit. Not external verification of every company filing.",
   "recovery": {
     "restored": 0,
     "reason": "No compatible financial recovery artifact"
   },
-  "finished_at": "2026-11-30T11:46:09.590383+00:00",
+  "finished_at": "2026-12-01T02:28:47.336561+00:00",
   "result": "audit_completed",
   "data_complete": false,
-  "generation": "generations/20261130T081055Z-721d774d",
+  "generation": "generations/20261201T022451Z-f519804b",
   "coverage": {
     "universe": 9876,
     "prices": 9876,
@@ -25,20 +25,19 @@
     "return_2y": 7010,
     "return_3y": 6231
   },
-  "snapshot_unchanged": true,
   "report_format": "financial-audit-summary-v1",
   "summary_policy": "Control values and whole-catalog totals are exact. Diagnostic lists are samples with omission counts; example nested evidence is in full_artifacts.",
   "full_artifacts": {
     "report": "company-financials-report.json",
-    "report_bytes": 293530,
-    "report_sha256": "3696ee69bbfec6d973a0876ad69f1eab07fee9535ebf9a3c565aca090d6e8dc9",
+    "report_bytes": 293785,
+    "report_sha256": "83c571c856ae571fba92cc8810b1f434a126eeed21619b257fa2a94e28103fcb",
     "per_security": "company-financials-all-securities.csv",
     "per_metric": "company-financials-all-metrics.csv",
     "recovery": "company-financials-recovery.json.gz",
     "recovery_manifest": "company-financials-recovery.manifest.json",
     "artifact_name": "sec-financials-audit-1",
     "artifact_name_prefix": "sec-financials-audit-",
-    "run_url": "https://github.com/sippakorntwo-glitch/stock-dashboard/actions/runs/46412086837",
+    "run_url": "https://github.com/sippakorntwo-glitch/stock-dashboard/actions/runs/46560659706",
     "availability": "Scheduled for upload by this run; availability depends on the artifact step and retention"
   },
   "before": {
@@ -3924,10 +3923,15 @@
     "conflicting_cells": 0,
     "failed": 0,
     "revised_cells": 0,
-    "errors": [],
+    "errors": [
+      {
+        "source": "SEC ticker index",
+        "error": "HTTPError"
+      }
+    ],
     "errors_summary": {
-      "total": 0,
-      "included": 0,
+      "total": 1,
+      "included": 1,
       "omitted": 0,
       "selection": "prefix"
     },
@@ -3939,7 +3943,20 @@
       "selection": "prefix"
     },
     "only_missing": true,
-    "cooldown_until": "2026-12-01T00:24:12.760688+00:00",
-    "provider_requests": 0
+    "cooldown_until": "2026-12-02T02:23:56.384394+00:00",
+    "provider_requests": 1,
+    "http_evidence": [
+      {
+        "url": "https://www.sec.gov/files/company_tickers.json",
+        "received_at": "2026-12-01T02:23:56.383363+00:00",
+        "http_status": 403
+      }
+    ],
+    "http_evidence_summary": {
+      "total": 1,
+      "included": 1,
+      "omitted": 0,
+      "selection": "prefix"
+    }
   }
 }
