@@ -1,22 +1,22 @@
 {
-  "recorded_at": "2026-12-05T03:41:02.362375+00:00",
-  "run_id": "47474490532",
+  "recorded_at": "2026-12-05T13:33:36.889826+00:00",
+  "run_id": "47524994962",
   "source_sha": "f259b94e86df4f2423be08b9bb7846675f7169ee",
-  "started_at": "2026-12-05T03:40:29.422537+00:00",
-  "source_generation": "generations/20261205T005726Z-1a7ac26f",
+  "started_at": "2026-12-05T13:27:02.664022+00:00",
+  "source_generation": "generations/20261205T040041Z-5b7432eb",
   "scope": "Every catalog member; source validation, period alignment and formula audit. Not external verification of every company filing.",
   "recovery": {
     "restored": 0,
     "reason": "No compatible financial recovery artifact"
   },
-  "finished_at": "2026-12-05T03:41:02.346020+00:00",
+  "finished_at": "2026-12-05T13:33:36.852778+00:00",
   "result": "audit_completed",
   "data_complete": false,
-  "generation": "generations/20261205T005726Z-1a7ac26f",
+  "generation": "generations/20261205T132858Z-1bb4f4e0",
   "coverage": {
     "universe": 9876,
     "prices": 9876,
-    "checked_today": 12,
+    "checked_today": 0,
     "industry": 9809,
     "info": 9876,
     "financial_statements": 4162,
@@ -25,20 +25,19 @@
     "return_2y": 7010,
     "return_3y": 6231
   },
-  "snapshot_unchanged": true,
   "report_format": "financial-audit-summary-v1",
   "summary_policy": "Control values and whole-catalog totals are exact. Diagnostic lists are samples with omission counts; example nested evidence is in full_artifacts.",
   "full_artifacts": {
     "report": "company-financials-report.json",
-    "report_bytes": 293531,
-    "report_sha256": "4738345afe7822203f24fe86b0e9d4617cd69ab08a4dfafdcc288001fe6240b8",
+    "report_bytes": 293785,
+    "report_sha256": "6cbae6554972a57aec369f7f1eea5571e76bfc3f7584060f601d52f97566f6e4",
     "per_security": "company-financials-all-securities.csv",
     "per_metric": "company-financials-all-metrics.csv",
     "recovery": "company-financials-recovery.json.gz",
     "recovery_manifest": "company-financials-recovery.manifest.json",
     "artifact_name": "sec-financials-audit-1",
     "artifact_name_prefix": "sec-financials-audit-",
-    "run_url": "https://github.com/sippakorntwo-glitch/stock-dashboard/actions/runs/47474490532",
+    "run_url": "https://github.com/sippakorntwo-glitch/stock-dashboard/actions/runs/47524994962",
     "availability": "Scheduled for upload by this run; availability depends on the artifact step and retention"
   },
   "before": {
@@ -181,8 +180,8 @@
         "not_applicable": 5676
       },
       "grossProfit": {
-        "available": 3060,
-        "not_reported": 1102,
+        "available": 3061,
+        "not_reported": 1101,
         "pending": 38,
         "not_applicable": 5676
       },
@@ -305,19 +304,19 @@
         "not_applicable": 5676
       },
       "operatingCashflow": {
-        "available": 4130,
-        "not_reported": 70,
+        "available": 4131,
+        "not_reported": 69,
         "not_applicable": 5676
       },
       "capex": {
-        "available": 3687,
-        "not_reported": 475,
+        "available": 3688,
+        "not_reported": 474,
         "pending": 38,
         "not_applicable": 5676
       },
       "freeCashflow": {
-        "available": 4059,
-        "not_reported": 141,
+        "available": 4060,
+        "not_reported": 140,
         "not_applicable": 5676
       },
       "fcfMargin": {
@@ -2118,8 +2117,8 @@
         "not_applicable": 5676
       },
       "grossProfit": {
-        "available": 3060,
-        "not_reported": 1102,
+        "available": 3061,
+        "not_reported": 1101,
         "pending": 38,
         "not_applicable": 5676
       },
@@ -2242,19 +2241,19 @@
         "not_applicable": 5676
       },
       "operatingCashflow": {
-        "available": 4130,
-        "not_reported": 70,
+        "available": 4131,
+        "not_reported": 69,
         "not_applicable": 5676
       },
       "capex": {
-        "available": 3687,
-        "not_reported": 475,
+        "available": 3688,
+        "not_reported": 474,
         "pending": 38,
         "not_applicable": 5676
       },
       "freeCashflow": {
-        "available": 4059,
-        "not_reported": 141,
+        "available": 4060,
+        "not_reported": 140,
         "not_applicable": 5676
       },
       "fcfMargin": {
@@ -3924,10 +3923,15 @@
     "conflicting_cells": 0,
     "failed": 0,
     "revised_cells": 0,
-    "errors": [],
+    "errors": [
+      {
+        "source": "SEC ticker index",
+        "error": "HTTPError"
+      }
+    ],
     "errors_summary": {
-      "total": 0,
-      "included": 0,
+      "total": 1,
+      "included": 1,
       "omitted": 0,
       "selection": "prefix"
     },
@@ -3939,7 +3943,20 @@
       "selection": "prefix"
     },
     "only_missing": true,
-    "cooldown_until": "2026-12-05T11:05:49.992740+00:00",
-    "provider_requests": 0
+    "cooldown_until": "2026-12-06T13:27:25.352462+00:00",
+    "provider_requests": 1,
+    "http_evidence": [
+      {
+        "url": "https://www.sec.gov/files/company_tickers.json",
+        "received_at": "2026-12-05T13:27:25.351362+00:00",
+        "http_status": 403
+      }
+    ],
+    "http_evidence_summary": {
+      "total": 1,
+      "included": 1,
+      "omitted": 0,
+      "selection": "prefix"
+    }
   }
 }
