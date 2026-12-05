@@ -1,22 +1,22 @@
 {
-  "recorded_at": "2026-12-05T04:05:20.781470+00:00",
-  "run_id": "47475179102",
+  "recorded_at": "2026-12-05T13:59:48.965693+00:00",
+  "run_id": "47526433765",
   "source_sha": "f259b94e86df4f2423be08b9bb7846675f7169ee",
-  "started_at": "2026-12-05T03:48:15.046718+00:00",
-  "source_generation": "generations/20261205T005726Z-1a7ac26f",
+  "started_at": "2026-12-05T13:43:01.150589+00:00",
+  "source_generation": "generations/20261205T132858Z-1bb4f4e0",
   "scope": "Every catalog member; source validation, period alignment and formula audit. Not external verification of every company filing.",
   "recovery": {
     "restored": 0,
     "reason": "No compatible financial recovery artifact"
   },
-  "finished_at": "2026-12-05T04:05:20.753421+00:00",
+  "finished_at": "2026-12-05T13:59:48.938882+00:00",
   "result": "audit_completed",
   "data_complete": false,
-  "generation": "generations/20261205T040041Z-5b7432eb",
+  "generation": "generations/20261205T135526Z-c76607a5",
   "coverage": {
     "universe": 9876,
     "prices": 9876,
-    "checked_today": 12,
+    "checked_today": 0,
     "industry": 9809,
     "info": 9876,
     "financial_statements": 4162,
@@ -29,15 +29,15 @@
   "summary_policy": "Control values and whole-catalog totals are exact. Diagnostic lists are samples with omission counts; example nested evidence is in full_artifacts.",
   "full_artifacts": {
     "report": "company-financials-report.json",
-    "report_bytes": 293524,
-    "report_sha256": "520b9e774c8ec77305fba8ba6f10f7db30a6d36dae5125128d49d2ef146a4c42",
+    "report_bytes": 293416,
+    "report_sha256": "903825572d4a55458b86d1d6158562dff747b0bedc4f1a5f92f2e71df3e00e74",
     "per_security": "company-financials-all-securities.csv",
     "per_metric": "company-financials-all-metrics.csv",
     "recovery": "company-financials-recovery.json.gz",
     "recovery_manifest": "company-financials-recovery.manifest.json",
     "artifact_name": "company-financials-audit-1",
     "artifact_name_prefix": "company-financials-audit-",
-    "run_url": "https://github.com/sippakorntwo-glitch/stock-dashboard/actions/runs/47475179102",
+    "run_url": "https://github.com/sippakorntwo-glitch/stock-dashboard/actions/runs/47526433765",
     "availability": "Scheduled for upload by this run; availability depends on the artifact step and retention"
   },
   "before": {
@@ -180,8 +180,8 @@
         "not_applicable": 5676
       },
       "grossProfit": {
-        "available": 3060,
-        "not_reported": 1102,
+        "available": 3061,
+        "not_reported": 1101,
         "pending": 38,
         "not_applicable": 5676
       },
@@ -304,19 +304,19 @@
         "not_applicable": 5676
       },
       "operatingCashflow": {
-        "available": 4130,
-        "not_reported": 70,
+        "available": 4131,
+        "not_reported": 69,
         "not_applicable": 5676
       },
       "capex": {
-        "available": 3687,
-        "not_reported": 475,
+        "available": 3688,
+        "not_reported": 474,
         "pending": 38,
         "not_applicable": 5676
       },
       "freeCashflow": {
-        "available": 4059,
-        "not_reported": 141,
+        "available": 4060,
+        "not_reported": 140,
         "not_applicable": 5676
       },
       "fcfMargin": {
@@ -3915,26 +3915,20 @@
     }
   },
   "collection": {
-    "due_before": 2983,
+    "due_before": 2962,
     "attempted": 400,
     "updated": 1,
-    "not_reported": 5,
-    "failed": 1,
-    "errors": [
-      {
-        "ticker": "HELP",
-        "error": "ValueError",
-        "rate_limited": false
-      }
-    ],
+    "not_reported": 1,
+    "failed": 0,
+    "errors": [],
     "errors_summary": {
-      "total": 1,
-      "included": 1,
+      "total": 0,
+      "included": 0,
       "omitted": 0,
       "selection": "prefix"
     },
     "symbols_updated": [
-      "PBT"
+      "SIEB"
     ],
     "symbols_updated_summary": {
       "total": 1,
@@ -3943,7 +3937,7 @@
       "selection": "prefix"
     },
     "only_missing": false,
-    "retained_fields": 7687,
-    "remaining_due": 2583
+    "retained_fields": 7758,
+    "remaining_due": 2562
   }
 }
