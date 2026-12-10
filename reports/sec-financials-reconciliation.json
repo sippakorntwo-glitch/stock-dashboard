@@ -1,18 +1,18 @@
 {
-  "recorded_at": "2026-12-09T21:19:11.867957+00:00",
-  "run_id": "48406516627",
+  "recorded_at": "2026-12-10T10:29:49.570623+00:00",
+  "run_id": "48525292406",
   "source_sha": "f259b94e86df4f2423be08b9bb7846675f7169ee",
-  "started_at": "2026-12-09T21:13:40.570275+00:00",
-  "source_generation": "generations/20261209T204850Z-c72331e3",
+  "started_at": "2026-12-10T10:28:54.575492+00:00",
+  "source_generation": "generations/20261210T073904Z-3011d872",
   "scope": "Every catalog member; source validation, period alignment and formula audit. Not external verification of every company filing.",
   "recovery": {
     "restored": 0,
     "reason": "No compatible financial recovery artifact"
   },
-  "finished_at": "2026-12-09T21:19:11.848752+00:00",
+  "finished_at": "2026-12-10T10:29:49.539636+00:00",
   "result": "audit_completed",
   "data_complete": false,
-  "generation": "generations/20261209T211453Z-6e6a26c6",
+  "generation": "generations/20261210T073904Z-3011d872",
   "coverage": {
     "universe": 9876,
     "prices": 9876,
@@ -25,19 +25,20 @@
     "return_2y": 7010,
     "return_3y": 6231
   },
+  "snapshot_unchanged": true,
   "report_format": "financial-audit-summary-v1",
   "summary_policy": "Control values and whole-catalog totals are exact. Diagnostic lists are samples with omission counts; example nested evidence is in full_artifacts.",
   "full_artifacts": {
     "report": "company-financials-report.json",
-    "report_bytes": 293785,
-    "report_sha256": "0eb349531f9382d49728100b441cc322f06686c2e91723fa1ca73b92ba19ea80",
+    "report_bytes": 293502,
+    "report_sha256": "14dbcd35e13bd88067af79f102dc1c75df63fbfac52528e9a60b5607582b6807",
     "per_security": "company-financials-all-securities.csv",
     "per_metric": "company-financials-all-metrics.csv",
     "recovery": "company-financials-recovery.json.gz",
     "recovery_manifest": "company-financials-recovery.manifest.json",
     "artifact_name": "sec-financials-audit-1",
     "artifact_name_prefix": "sec-financials-audit-",
-    "run_url": "https://github.com/sippakorntwo-glitch/stock-dashboard/actions/runs/48406516627",
+    "run_url": "https://github.com/sippakorntwo-glitch/stock-dashboard/actions/runs/48525292406",
     "availability": "Scheduled for upload by this run; availability depends on the artifact step and retention"
   },
   "before": {
@@ -47,7 +48,7 @@
       "statements_available": 4159,
       "companies_rechecked_revision": 4159,
       "companies_with_statement_gaps": 4028,
-      "companies_without_financial_currency": 40,
+      "companies_without_financial_currency": 39,
       "companies_checked_with_sec": 0,
       "companies_with_source_disagreements": 0,
       "sec_filled_cells": 0,
@@ -57,20 +58,20 @@
     },
     "field_counts": {
       "marketCap": {
-        "available": 4182,
-        "not_reported": 18,
+        "available": 4183,
+        "not_reported": 17,
         "not_applicable": 5676
       },
       "enterpriseValue": {
         "available": 3919,
-        "missing_inputs": 196,
-        "not_reported": 85,
+        "missing_inputs": 197,
+        "not_reported": 84,
         "not_applicable": 5676
       },
       "trailingPE": {
         "available": 2286,
-        "not_meaningful": 1743,
-        "not_reported": 171,
+        "not_meaningful": 1744,
+        "not_reported": 170,
         "not_applicable": 5676
       },
       "forwardPE": {
@@ -80,30 +81,30 @@
         "not_applicable": 5676
       },
       "priceToBook": {
-        "available": 3621,
+        "available": 3622,
         "not_meaningful": 546,
-        "not_reported": 33,
+        "not_reported": 32,
         "not_applicable": 5676
       },
       "priceToSales": {
         "available": 3402,
-        "not_reported": 589,
-        "missing_inputs": 178,
+        "not_reported": 588,
+        "missing_inputs": 179,
         "not_meaningful": 31,
         "not_applicable": 5676
       },
       "evRevenue": {
         "available": 3388,
-        "not_reported": 605,
-        "missing_inputs": 176,
+        "not_reported": 604,
+        "missing_inputs": 177,
         "not_meaningful": 31,
         "not_applicable": 5676
       },
       "evEbitda": {
         "available": 2061,
-        "not_reported": 834,
+        "not_reported": 833,
         "not_meaningful": 1131,
-        "missing_inputs": 174,
+        "missing_inputs": 175,
         "not_applicable": 5676
       },
       "grossMargins": {
@@ -144,8 +145,8 @@
         "not_applicable": 5676
       },
       "revenueGrowth": {
-        "available": 3457,
-        "not_reported": 743,
+        "available": 3458,
+        "not_reported": 742,
         "not_applicable": 5676
       },
       "earningsGrowth": {
@@ -340,15 +341,15 @@
         "not_applicable": 5676
       },
       "dividendYield": {
-        "available": 4099,
+        "available": 4100,
         "invalid": 96,
-        "not_reported": 5,
+        "not_reported": 4,
         "not_applicable": 5676
       },
       "payoutRatio": {
         "available": 2277,
-        "not_meaningful": 1131,
-        "not_reported": 792,
+        "not_meaningful": 1132,
+        "not_reported": 791,
         "not_applicable": 5676
       },
       "dividendsPaid": {
@@ -466,7 +467,6 @@
       "SEV",
       "RGT",
       "VRXA",
-      "RITR",
       "BIOT",
       "RMSG",
       "SI",
@@ -474,8 +474,8 @@
       "PLTS"
     ],
     "missing_currency_symbols_summary": {
-      "total": 40,
-      "included": 40,
+      "total": 39,
+      "included": 39,
       "omitted": 0,
       "selection": "prefix"
     },
@@ -1984,7 +1984,7 @@
       "statements_available": 4159,
       "companies_rechecked_revision": 4159,
       "companies_with_statement_gaps": 4028,
-      "companies_without_financial_currency": 40,
+      "companies_without_financial_currency": 39,
       "companies_checked_with_sec": 0,
       "companies_with_source_disagreements": 0,
       "sec_filled_cells": 0,
@@ -1994,20 +1994,20 @@
     },
     "field_counts": {
       "marketCap": {
-        "available": 4182,
-        "not_reported": 18,
+        "available": 4183,
+        "not_reported": 17,
         "not_applicable": 5676
       },
       "enterpriseValue": {
         "available": 3919,
-        "missing_inputs": 196,
-        "not_reported": 85,
+        "missing_inputs": 197,
+        "not_reported": 84,
         "not_applicable": 5676
       },
       "trailingPE": {
         "available": 2286,
-        "not_meaningful": 1743,
-        "not_reported": 171,
+        "not_meaningful": 1744,
+        "not_reported": 170,
         "not_applicable": 5676
       },
       "forwardPE": {
@@ -2017,30 +2017,30 @@
         "not_applicable": 5676
       },
       "priceToBook": {
-        "available": 3621,
+        "available": 3622,
         "not_meaningful": 546,
-        "not_reported": 33,
+        "not_reported": 32,
         "not_applicable": 5676
       },
       "priceToSales": {
         "available": 3402,
-        "not_reported": 589,
-        "missing_inputs": 178,
+        "not_reported": 588,
+        "missing_inputs": 179,
         "not_meaningful": 31,
         "not_applicable": 5676
       },
       "evRevenue": {
         "available": 3388,
-        "not_reported": 605,
-        "missing_inputs": 176,
+        "not_reported": 604,
+        "missing_inputs": 177,
         "not_meaningful": 31,
         "not_applicable": 5676
       },
       "evEbitda": {
         "available": 2061,
-        "not_reported": 834,
+        "not_reported": 833,
         "not_meaningful": 1131,
-        "missing_inputs": 174,
+        "missing_inputs": 175,
         "not_applicable": 5676
       },
       "grossMargins": {
@@ -2081,8 +2081,8 @@
         "not_applicable": 5676
       },
       "revenueGrowth": {
-        "available": 3457,
-        "not_reported": 743,
+        "available": 3458,
+        "not_reported": 742,
         "not_applicable": 5676
       },
       "earningsGrowth": {
@@ -2277,15 +2277,15 @@
         "not_applicable": 5676
       },
       "dividendYield": {
-        "available": 4099,
+        "available": 4100,
         "invalid": 96,
-        "not_reported": 5,
+        "not_reported": 4,
         "not_applicable": 5676
       },
       "payoutRatio": {
         "available": 2277,
-        "not_meaningful": 1131,
-        "not_reported": 792,
+        "not_meaningful": 1132,
+        "not_reported": 791,
         "not_applicable": 5676
       },
       "dividendsPaid": {
@@ -2403,7 +2403,6 @@
       "SEV",
       "RGT",
       "VRXA",
-      "RITR",
       "BIOT",
       "RMSG",
       "SI",
@@ -2411,8 +2410,8 @@
       "PLTS"
     ],
     "missing_currency_symbols_summary": {
-      "total": 40,
-      "included": 40,
+      "total": 39,
+      "included": 39,
       "omitted": 0,
       "selection": "prefix"
     },
@@ -3923,15 +3922,10 @@
     "conflicting_cells": 0,
     "failed": 0,
     "revised_cells": 0,
-    "errors": [
-      {
-        "source": "SEC ticker index",
-        "error": "HTTPError"
-      }
-    ],
+    "errors": [],
     "errors_summary": {
-      "total": 1,
-      "included": 1,
+      "total": 0,
+      "included": 0,
       "omitted": 0,
       "selection": "prefix"
     },
@@ -3944,19 +3938,6 @@
     },
     "only_missing": true,
     "cooldown_until": "2026-12-10T21:13:54.719746+00:00",
-    "provider_requests": 1,
-    "http_evidence": [
-      {
-        "url": "https://www.sec.gov/files/company_tickers.json",
-        "received_at": "2026-12-09T21:13:54.718871+00:00",
-        "http_status": 403
-      }
-    ],
-    "http_evidence_summary": {
-      "total": 1,
-      "included": 1,
-      "omitted": 0,
-      "selection": "prefix"
-    }
+    "provider_requests": 0
   }
 }
