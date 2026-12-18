@@ -1,15 +1,15 @@
 {
-  "recorded_at": "2026-12-18T16:20:20.216588+00:00",
-  "run_id": "50336465838",
+  "recorded_at": "2026-12-18T20:39:48.516687+00:00",
+  "run_id": "50383605765",
   "source_sha": "f259b94e86df4f2423be08b9bb7846675f7169ee",
-  "started_at": "2026-12-18T16:19:45.281942+00:00",
+  "started_at": "2026-12-18T20:39:04.413319+00:00",
   "source_generation": "generations/20261218T141139Z-36e95d5e",
   "scope": "Every catalog member; source validation, period alignment and formula audit. Not external verification of every company filing.",
   "recovery": {
     "restored": 0,
     "reason": "No compatible financial recovery artifact"
   },
-  "finished_at": "2026-12-18T16:20:20.197061+00:00",
+  "finished_at": "2026-12-18T20:39:48.492039+00:00",
   "result": "audit_completed",
   "data_complete": false,
   "generation": "generations/20261218T141139Z-36e95d5e",
@@ -31,14 +31,14 @@
   "full_artifacts": {
     "report": "company-financials-report.json",
     "report_bytes": 293614,
-    "report_sha256": "5549ca7cc2e6234659156493dd53c4e332f54883e8e61f07a0252cac2c65842b",
+    "report_sha256": "ba1bf0ffdc25bb06f24ee6236ae2a1092207581886cbf2bde22434cb3acb7863",
     "per_security": "company-financials-all-securities.csv",
     "per_metric": "company-financials-all-metrics.csv",
     "recovery": "company-financials-recovery.json.gz",
     "recovery_manifest": "company-financials-recovery.manifest.json",
     "artifact_name": "sec-financials-audit-1",
     "artifact_name_prefix": "sec-financials-audit-",
-    "run_url": "https://github.com/sippakorntwo-glitch/stock-dashboard/actions/runs/50336465838",
+    "run_url": "https://github.com/sippakorntwo-glitch/stock-dashboard/actions/runs/50383605765",
     "availability": "Scheduled for upload by this run; availability depends on the artifact step and retention"
   },
   "before": {
