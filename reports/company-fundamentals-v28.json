@@ -1,18 +1,18 @@
 {
-  "recorded_at": "2026-12-20T01:39:59.796123+00:00",
-  "run_id": "50564688775",
+  "recorded_at": "2026-12-20T10:38:55.162114+00:00",
+  "run_id": "50612897949",
   "source_sha": "f259b94e86df4f2423be08b9bb7846675f7169ee",
-  "started_at": "2026-12-20T01:25:16.373026+00:00",
-  "source_generation": "generations/20261219T211611Z-7c151761",
+  "started_at": "2026-12-20T10:23:33.049125+00:00",
+  "source_generation": "generations/20261220T051403Z-f4ac2337",
   "scope": "Every catalog member; source validation, period alignment and formula audit. Not external verification of every company filing.",
   "recovery": {
     "restored": 0,
     "reason": "No compatible financial recovery artifact"
   },
-  "finished_at": "2026-12-20T01:39:59.773983+00:00",
+  "finished_at": "2026-12-20T10:38:55.134560+00:00",
   "result": "audit_completed",
   "data_complete": false,
-  "generation": "generations/20261220T013538Z-b8b7a8f4",
+  "generation": "generations/20261220T103423Z-27dc82b0",
   "coverage": {
     "universe": 9876,
     "prices": 9876,
@@ -30,14 +30,14 @@
   "full_artifacts": {
     "report": "company-financials-report.json",
     "report_bytes": 293482,
-    "report_sha256": "9386a5fe7f0e15f267e18b114794c3a34587c8d62c13f1cfc42e7738eb2dc112",
+    "report_sha256": "26167f640805e448b320dc071961f1fc94efd2472ecb88af1c4b8206d23e9f35",
     "per_security": "company-financials-all-securities.csv",
     "per_metric": "company-financials-all-metrics.csv",
     "recovery": "company-financials-recovery.json.gz",
     "recovery_manifest": "company-financials-recovery.manifest.json",
     "artifact_name": "company-financials-audit-1",
     "artifact_name_prefix": "company-financials-audit-",
-    "run_url": "https://github.com/sippakorntwo-glitch/stock-dashboard/actions/runs/50564688775",
+    "run_url": "https://github.com/sippakorntwo-glitch/stock-dashboard/actions/runs/50612897949",
     "availability": "Scheduled for upload by this run; availability depends on the artifact step and retention"
   },
   "before": {
@@ -3921,10 +3921,10 @@
     }
   },
   "collection": {
-    "due_before": 1361,
+    "due_before": 1360,
     "attempted": 400,
     "updated": 0,
-    "not_reported": 1,
+    "not_reported": 0,
     "failed": 0,
     "errors": [],
     "errors_summary": {
@@ -3941,7 +3941,7 @@
       "selection": "prefix"
     },
     "only_missing": false,
-    "retained_fields": 20385,
-    "remaining_due": 961
+    "retained_fields": 20341,
+    "remaining_due": 960
   }
 }
