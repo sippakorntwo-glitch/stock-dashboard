@@ -1,18 +1,18 @@
 {
-  "recorded_at": "2026-12-27T13:30:22.645619+00:00",
-  "run_id": "52115669889",
+  "recorded_at": "2026-12-27T18:55:59.623802+00:00",
+  "run_id": "52155631505",
   "source_sha": "f259b94e86df4f2423be08b9bb7846675f7169ee",
-  "started_at": "2026-12-27T13:29:39.243788+00:00",
-  "source_generation": "generations/20261227T113853Z-b0d764a7",
+  "started_at": "2026-12-27T18:55:05.819512+00:00",
+  "source_generation": "generations/20261227T144424Z-7436865d",
   "scope": "Every catalog member; source validation, period alignment and formula audit. Not external verification of every company filing.",
   "recovery": {
     "restored": 0,
     "reason": "No compatible financial recovery artifact"
   },
-  "finished_at": "2026-12-27T13:30:22.622933+00:00",
+  "finished_at": "2026-12-27T18:55:59.594021+00:00",
   "result": "audit_completed",
   "data_complete": false,
-  "generation": "generations/20261227T113853Z-b0d764a7",
+  "generation": "generations/20261227T144424Z-7436865d",
   "coverage": {
     "universe": 9876,
     "prices": 9876,
@@ -31,14 +31,14 @@
   "full_artifacts": {
     "report": "company-financials-report.json",
     "report_bytes": 293614,
-    "report_sha256": "f2e28ad2decad8f7d407275df387a101dc183c6fabadcd9217910284e0178973",
+    "report_sha256": "32f1ebb542ff65e3ff4dc7b12b73603311f4b6e4be756b1cea4c181f311183af",
     "per_security": "company-financials-all-securities.csv",
     "per_metric": "company-financials-all-metrics.csv",
     "recovery": "company-financials-recovery.json.gz",
     "recovery_manifest": "company-financials-recovery.manifest.json",
     "artifact_name": "sec-financials-audit-1",
     "artifact_name_prefix": "sec-financials-audit-",
-    "run_url": "https://github.com/sippakorntwo-glitch/stock-dashboard/actions/runs/52115669889",
+    "run_url": "https://github.com/sippakorntwo-glitch/stock-dashboard/actions/runs/52155631505",
     "availability": "Scheduled for upload by this run; availability depends on the artifact step and retention"
   },
   "before": {
