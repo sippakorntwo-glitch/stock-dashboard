@@ -1,18 +1,18 @@
 {
-  "recorded_at": "2026-12-30T19:40:33.035692+00:00",
-  "run_id": "52825372309",
+  "recorded_at": "2026-12-31T01:07:25.356264+00:00",
+  "run_id": "52875774195",
   "source_sha": "f259b94e86df4f2423be08b9bb7846675f7169ee",
-  "started_at": "2026-12-30T19:39:38.538435+00:00",
-  "source_generation": "generations/20261230T152353Z-efd14c3d",
+  "started_at": "2026-12-31T01:06:30.816711+00:00",
+  "source_generation": "generations/20261230T233711Z-37e87133",
   "scope": "Every catalog member; source validation, period alignment and formula audit. Not external verification of every company filing.",
   "recovery": {
     "restored": 0,
     "reason": "No compatible financial recovery artifact"
   },
-  "finished_at": "2026-12-30T19:40:33.004725+00:00",
+  "finished_at": "2026-12-31T01:07:25.326273+00:00",
   "result": "audit_completed",
   "data_complete": false,
-  "generation": "generations/20261230T152353Z-efd14c3d",
+  "generation": "generations/20261230T233711Z-37e87133",
   "coverage": {
     "universe": 9876,
     "prices": 9876,
@@ -31,14 +31,14 @@
   "full_artifacts": {
     "report": "company-financials-report.json",
     "report_bytes": 293614,
-    "report_sha256": "385ffa190b76cdf130797d446143b2f90fc72e4f9dcc6685f4ca0d21b32d7885",
+    "report_sha256": "8d6551d99368588ce8c21bddc209be3e364472b661b3b15b088d7e3fe488b4bf",
     "per_security": "company-financials-all-securities.csv",
     "per_metric": "company-financials-all-metrics.csv",
     "recovery": "company-financials-recovery.json.gz",
     "recovery_manifest": "company-financials-recovery.manifest.json",
     "artifact_name": "sec-financials-audit-1",
     "artifact_name_prefix": "sec-financials-audit-",
-    "run_url": "https://github.com/sippakorntwo-glitch/stock-dashboard/actions/runs/52825372309",
+    "run_url": "https://github.com/sippakorntwo-glitch/stock-dashboard/actions/runs/52875774195",
     "availability": "Scheduled for upload by this run; availability depends on the artifact step and retention"
   },
   "before": {
@@ -76,8 +76,8 @@
       },
       "forwardPE": {
         "available": 2426,
-        "not_meaningful": 902,
-        "not_reported": 872,
+        "not_meaningful": 901,
+        "not_reported": 873,
         "not_applicable": 5676
       },
       "priceToBook": {
@@ -2016,8 +2016,8 @@
       },
       "forwardPE": {
         "available": 2426,
-        "not_meaningful": 902,
-        "not_reported": 872,
+        "not_meaningful": 901,
+        "not_reported": 873,
         "not_applicable": 5676
       },
       "priceToBook": {
