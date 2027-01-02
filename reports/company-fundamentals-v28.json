@@ -1,18 +1,18 @@
 {
-  "recorded_at": "2027-01-02T03:15:07.149163+00:00",
-  "run_id": "53238544871",
+  "recorded_at": "2027-01-02T12:03:21.305313+00:00",
+  "run_id": "53292624805",
   "source_sha": "f259b94e86df4f2423be08b9bb7846675f7169ee",
-  "started_at": "2027-01-02T02:54:50.105639+00:00",
-  "source_generation": "generations/20270101T234949Z-ea03f974",
+  "started_at": "2027-01-02T11:44:39.784816+00:00",
+  "source_generation": "generations/20270102T030809Z-8a083652",
   "scope": "Every catalog member; source validation, period alignment and formula audit. Not external verification of every company filing.",
   "recovery": {
     "restored": 0,
     "reason": "No compatible financial recovery artifact"
   },
-  "finished_at": "2027-01-02T03:15:07.124613+00:00",
+  "finished_at": "2027-01-02T12:03:21.283284+00:00",
   "result": "audit_completed",
   "data_complete": false,
-  "generation": "generations/20270102T030809Z-8a083652",
+  "generation": "generations/20270102T115634Z-2e45b41b",
   "coverage": {
     "universe": 9876,
     "prices": 9876,
@@ -29,15 +29,15 @@
   "summary_policy": "Control values and whole-catalog totals are exact. Diagnostic lists are samples with omission counts; example nested evidence is in full_artifacts.",
   "full_artifacts": {
     "report": "company-financials-report.json",
-    "report_bytes": 293499,
-    "report_sha256": "c19f3868b91b06c14500a61975344e7e30b94d9d10775399a6a10cddcdf0b3fd",
+    "report_bytes": 293591,
+    "report_sha256": "d567778f1ff8e55a5cc003ca2fdc564d0c22d92ecca5fb1c5e9c6d1fc09cbfdb",
     "per_security": "company-financials-all-securities.csv",
     "per_metric": "company-financials-all-metrics.csv",
     "recovery": "company-financials-recovery.json.gz",
     "recovery_manifest": "company-financials-recovery.manifest.json",
     "artifact_name": "company-financials-audit-1",
     "artifact_name_prefix": "company-financials-audit-",
-    "run_url": "https://github.com/sippakorntwo-glitch/stock-dashboard/actions/runs/53238544871",
+    "run_url": "https://github.com/sippakorntwo-glitch/stock-dashboard/actions/runs/53292624805",
     "availability": "Scheduled for upload by this run; availability depends on the artifact step and retention"
   },
   "before": {
@@ -3921,29 +3921,33 @@
     }
   },
   "collection": {
-    "due_before": 2166,
+    "due_before": 1766,
     "attempted": 400,
-    "updated": 1,
-    "not_reported": 1,
-    "failed": 0,
-    "errors": [],
-    "errors_summary": {
-      "total": 0,
-      "included": 0,
-      "omitted": 0,
-      "selection": "prefix"
-    },
-    "symbols_updated": [
-      "KT"
+    "updated": 0,
+    "not_reported": 4,
+    "failed": 1,
+    "errors": [
+      {
+        "ticker": "HELP",
+        "error": "ValueError",
+        "rate_limited": false
+      }
     ],
-    "symbols_updated_summary": {
+    "errors_summary": {
       "total": 1,
       "included": 1,
       "omitted": 0,
       "selection": "prefix"
     },
+    "symbols_updated": [],
+    "symbols_updated_summary": {
+      "total": 0,
+      "included": 0,
+      "omitted": 0,
+      "selection": "prefix"
+    },
     "only_missing": false,
-    "retained_fields": 20685,
-    "remaining_due": 1766
+    "retained_fields": 20451,
+    "remaining_due": 1366
   }
 }
